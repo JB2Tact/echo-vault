@@ -1,5 +1,5 @@
 import React, { useState, useCallback, useEffect } from 'react';
-import { X, Mic, AlertCircle, Wifi, WifiOff, Sparkles, Check } from 'lucide-react';
+import { X, Circle, AlertCircle, Wifi, WifiOff, Sparkles, Check } from 'lucide-react';
 import { useRecorder } from '../hooks/useRecorder';
 import { RecordButton } from './RecordButton';
 import { Waveform } from './Waveform';
@@ -318,7 +318,7 @@ export const RecordingModal: React.FC<RecordingModalProps> = ({
               </>
             ) : (
               <div className="flex flex-col items-center text-gray-400">
-                <Mic size={48} className="mb-4 opacity-50" />
+                <Circle size={48} className="mb-4 opacity-50" />
                 <p className="text-sm">Tap the button to start recording</p>
               </div>
             )}
