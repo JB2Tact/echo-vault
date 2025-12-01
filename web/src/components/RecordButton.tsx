@@ -1,5 +1,5 @@
 import React from 'react';
-import { Circle, Square, Plus } from 'lucide-react';
+import { Mic, Square, Plus } from 'lucide-react';
 
 interface RecordButtonProps {
   isRecording: boolean;
@@ -56,7 +56,7 @@ export const RecordButton: React.FC<RecordButtonProps> = ({
         {isRecording ? (
           <Square size={iconSize[size]} className="fill-white text-white" />
         ) : (
-          <Circle size={iconSize[size]} className="text-white" />
+          <Mic size={iconSize[size]} className="text-white" />
         )}
       </span>
     </button>

@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { 
-  Search, FolderOpen, Settings, Clock, Circle,
+  Search, Mic, FolderOpen, Settings, Clock,
   Brain, FileText,
   ChevronRight, Command, Hash, Zap
 } from 'lucide-react';
@@ -85,7 +85,7 @@ export const CommandPalette: React.FC<CommandPaletteProps> = ({
     commands.push({
       id: 'record',
       type: 'action',
-      icon: <Circle size={18} className="text-red-400" />,
+      icon: <Mic size={18} className="text-red-400" />,
       title: 'New Recording',
       subtitle: 'Start a new voice note',
       shortcut: '⌘R',

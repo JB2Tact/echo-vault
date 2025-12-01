@@ -1,5 +1,5 @@
 import React, { useRef } from 'react';
-import { ChevronLeft, ChevronRight, Star, Clock, Circle } from 'lucide-react';
+import { ChevronLeft, ChevronRight, Star, Clock, Mic } from 'lucide-react';
 import type { Note } from '../types';
 import { NoteCard } from './NoteCard';
 
@@ -14,7 +14,7 @@ interface NoteCarouselProps {
 const iconMap = {
   star: Star,
   clock: Clock,
-  mic: Circle,
+  mic: Mic,
 };
 
 export const NoteCarousel: React.FC<NoteCarouselProps> = ({

@@ -1,4 +1,5 @@
 import React, { useState, useCallback, useMemo, useEffect } from 'react';
+import { Mic } from 'lucide-react';
 import { useNotes } from './hooks/useNotes';
 import { advancedSearchNotes, initializeSearch, type SearchFilters } from './utils/search';
 import { Header } from './components/Header';
@@ -401,7 +402,7 @@ function App() {
                 <div className="relative mb-8">
                   <div className="absolute inset-0 bg-accent/20 blur-3xl rounded-full" />
                   <div className="relative w-24 h-24 rounded-3xl bg-gradient-to-br from-accent/20 to-glow-purple/20 border border-white/[0.08] flex items-center justify-center">
-                    <span className="text-5xl">🎙️</span>
+                    <Mic size={40} className="text-accent" />
                   </div>
                 </div>
                 <h2 className="text-2xl md:text-3xl font-semibold text-white mb-3 tracking-tight">Welcome to EchoVault</h2>
