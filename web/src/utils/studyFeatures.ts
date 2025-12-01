@@ -14,14 +14,13 @@ import type { Note, StudySession, ReviewSchedule, Bookmark } from '../types';
 // AI TAG SUGGESTIONS (TF-IDF + Gemini)
 // ============================================
 
-// Common academic tag categories
-// eslint-disable-next-line @typescript-eslint/no-unused-vars
-const _TAG_CATEGORIES = {
-  content: ['definition', 'example', 'formula', 'theorem', 'concept', 'principle'],
-  importance: ['exam', 'midterm', 'final', 'quiz', 'important', 'key-point'],
-  type: ['lecture', 'discussion', 'review', 'tutorial', 'lab', 'seminar'],
-  action: ['todo', 'review-later', 'practice', 'memorize', 'understand'],
-};
+// Common academic tag categories (for future use)
+// const TAG_CATEGORIES = {
+//   content: ['definition', 'example', 'formula', 'theorem', 'concept', 'principle'],
+//   importance: ['exam', 'midterm', 'final', 'quiz', 'important', 'key-point'],
+//   type: ['lecture', 'discussion', 'review', 'tutorial', 'lab', 'seminar'],
+//   action: ['todo', 'review-later', 'practice', 'memorize', 'understand'],
+// };
 
 /**
  * TF-IDF based keyword extraction for tag suggestions
