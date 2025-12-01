@@ -15,7 +15,8 @@ import type { Note, StudySession, ReviewSchedule, Bookmark } from '../types';
 // ============================================
 
 // Common academic tag categories
-const TAG_CATEGORIES = {
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+const _TAG_CATEGORIES = {
   content: ['definition', 'example', 'formula', 'theorem', 'concept', 'principle'],
   importance: ['exam', 'midterm', 'final', 'quiz', 'important', 'key-point'],
   type: ['lecture', 'discussion', 'review', 'tutorial', 'lab', 'seminar'],

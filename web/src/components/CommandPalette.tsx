@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useCallback, useMemo, useRef } from 'react';
 import { 
-  Search, Mic, FolderOpen, Settings, Star, Clock, 
-  BookOpen, Brain, FileText, Sparkles, Play, X,
+  Search, Mic, FolderOpen, Settings, Clock, 
+  Brain, FileText,
   ChevronRight, Command, Hash, Zap
 } from 'lucide-react';
 import type { Note } from '../types';

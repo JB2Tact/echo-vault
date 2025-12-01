@@ -1,12 +1,11 @@
 import React, { useState, useMemo, useCallback } from 'react';
-import { X, ZoomIn, ZoomOut, Maximize2, Search, BookOpen } from 'lucide-react';
+import { ZoomIn, ZoomOut, Maximize2, Search, BookOpen } from 'lucide-react';
 import { Modal } from './Modal';
 import type { Note } from '../types';
 import { 
   buildKnowledgeGraph, 
   findRelatedTopics,
-  type TopicNode,
-  type KnowledgeGraph as KnowledgeGraphType 
+  type TopicNode
 } from '../utils/studyFeatures';
 import { ACADEMIC_CATEGORIES, type CategoryName } from '../utils/topicDetection';
 
