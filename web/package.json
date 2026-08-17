@@ -17,6 +17,7 @@
   },
   "dependencies": {
     "@fontsource/montserrat": "^5.0.17",
+    "@vercel/analytics": "^2.0.1",
     "fuse.js": "^7.0.0",
     "localforage": "^1.10.0",
     "lucide-react": "^0.294.0",
