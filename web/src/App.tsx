@@ -1,5 +1,6 @@
 import React, { useState, useCallback, useMemo, useEffect } from 'react';
 import { Mic } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { useNotes } from './hooks/useNotes';
 import { advancedSearchNotes, initializeSearch, type SearchFilters } from './utils/search';
 import { Header } from './components/Header';
@@ -648,6 +649,9 @@ function App() {
         notes={notes}
         onNoteClick={handleNoteClick}
       />
+
+      {/* Vercel Analytics */}
+      <Analytics />
     </div>
   );
 }
